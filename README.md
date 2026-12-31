@@ -30,9 +30,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,php,laravel,dart,flutter,js,html,css,mysql,docker,git,github&theme=dark&perline=6" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,php,laravel,dart,flutter,js,html,css,mysql,docker,git,github&theme=light&perline=6" />
-    <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=java,php,laravel,dart,flutter,js,html,css,mysql,docker,git,github&theme=dark&perline=6" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cphp%2Claravel%2Cdart%2Cflutter%2Cjs%2Chtml%2Ccss%2Cmysql%2Cdocker%2Cgit%2Cgithub&theme=dark&perline=6" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cphp%2Claravel%2Cdart%2Cflutter%2Cjs%2Chtml%2Ccss%2Cmysql%2Cdocker%2Cgit%2Cgithub&theme=light&perline=6" />
+    <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=java%2Cphp%2Claravel%2Cdart%2Cflutter%2Cjs%2Chtml%2Ccss%2Cmysql%2Cdocker%2Cgit%2Cgithub&theme=dark&perline=6" />
   </picture>
 </p>
 
